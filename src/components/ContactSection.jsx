@@ -55,6 +55,7 @@ const ContactSection = () => {
                     link: "tel:+916354074748"
                 }
             ]
+
         },
         {
             icon: <Mail size={22} strokeWidth={1.5} />,
