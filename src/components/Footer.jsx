@@ -113,8 +113,8 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center gap-3">
                                 <Mail size={18} className="text-[#2e5b47] shrink-0" />
-                                <a href="mailto:greeneradisposable@gmail.com" className="hover:text-white transition-colors duration-300 break-all">
-                                    greeneradisposable@gmail.com
+                                <a href="mailto: sales@greeneradisposavles.com" className="hover:text-white transition-colors duration-300 break-all">
+                                    sales@greeneradisposavles.com
                                 </a>
                             </li>
                             <li className="flex items-center gap-3">

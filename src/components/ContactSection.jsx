@@ -61,8 +61,8 @@ const ContactSection = () => {
             label: "Email",
             items: [
                 {
-                    text: "greeneradisposable@gmail.com",
-                    link: "mailto:greeneradisposable@gmail.com"
+                    text: " sales@greeneradisposavles.com",
+                    link: "mailto: sales@greeneradisposavles.com"
                 }
             ]
         },
